@@ -1,4 +1,10 @@
+<p align="center"><img src="assets/logo.svg" width="72" alt="threed logo"></p>
+
 # threed
+
+> 3D creation as engineering — geometry that validates, not just renders.
+
+**English** · [Português](README.pt-BR.md)
 
 A big skill for **3D model creation** — procedural, Blender-scripted, and AI-generated geometry that actually validates. Born from merging the best 3D-agent skills found on GitHub into one discipline: the mesh is data, the agent's blindness is compensated with two verification channels (numbers + renders), and nothing ships without a roundtrip.
 
