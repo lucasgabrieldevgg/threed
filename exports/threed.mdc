@@ -1,7 +1,7 @@
 ---
 description: threed — 3D model creation as an engineering discipline: mesh craft (manifold, normals, units, budgets, slop list), parametric CAD (OpenSCAD/CadQuery), Blender headless (numbered builds, review renders, bake, roundtrip), AI generation (concept-first, price-before-spend, staged chain, repair), formats/optimization (trimesh, gltf-transform), 3D-print readiness. Apply when making, converting, repairing, validating, or exporting any 3D model.
 globs:
-alwaysApply: true
+alwaysApply: false
 ---
 
 # threed (Cursor rules export)
