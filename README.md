@@ -31,7 +31,7 @@ Plus a Cursor rules export at `exports/threed.mdc`.
 
 **Claude Code / GLM / any SKILL.md host:**
 ```bash
-git clone https://github.com/lucasgabrieldevgg/threed.git ~/.claude/skills/threed
+git clone https://github.com/lucsdevgg/threed.git ~/.claude/skills/threed
 ```
 
 **Cursor:** copy `exports/threed.mdc` to `.cursor/rules/threed.mdc`.
